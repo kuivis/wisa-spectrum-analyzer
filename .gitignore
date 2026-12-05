@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local RF data (may include nearby SSIDs and BSSIDs)
+/captures/
+*.bin
+*.csv
+*.json
+*.pcap
+*.pcapng
+*.log
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
